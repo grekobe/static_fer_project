@@ -1,0 +1,46 @@
+# OS / IDE noise
+.DS_Store
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data and datasets
+src/data/
+data/
+datasets/
+*.csv
+
+# Trained models / checkpoints
+src/models/
+models/
+*.h5
+*.keras
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+*.tflite
+checkpoints/
+saved_model/
+
+# Training / evaluation outputs
+*.log
+logs/
+runs/
+wandb/
+outputs/
+test_results*.png
+*confusion_matrix*.png
+*.npy
+*.npz
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/

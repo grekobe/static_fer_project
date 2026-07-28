@@ -1,0 +1,18 @@
+# Pinned versions verified to work together during development.
+# mediapipe MUST be 0.10.13 (or another version that still ships the legacy
+# `mediapipe.solutions.face_mesh` API) -- 0.10.14+ removed it in favor of the
+# newer Tasks API, which needs a separately-downloaded model file and different
+# code. If you want to use a newer mediapipe, see the note in
+# src/feature_extraction.py's docstring.
+mediapipe==0.10.13
+# mediapipe pulls in opencv-contrib-python automatically (provides cv2) --
+# do not also pip install opencv-python, the two can conflict.
+numpy>=1.26,<2.0
+scikit-learn>=1.3
+joblib>=1.3
+torch>=2.0
+
+matplotlib
+tensorflow
+pandas
+seaborn
