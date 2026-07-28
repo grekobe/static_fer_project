@@ -34,8 +34,6 @@ logs/
 runs/
 wandb/
 outputs/
-test_results*.png
-*confusion_matrix*.png
 *.npy
 *.npz
 
